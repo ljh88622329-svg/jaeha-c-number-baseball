@@ -122,4 +122,3 @@ int main(void) {
     printf("최종 전적 - %d승 %d패. 프로그램을 종료합니다.\n", win_cnt, lose_cnt);
     return 0;
 }
-오른쪽 위 Commit changes... 버튼을 누르고, 커밋 메시지에
